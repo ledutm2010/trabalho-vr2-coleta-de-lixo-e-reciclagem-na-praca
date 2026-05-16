@@ -1,4 +1,3 @@
-```markdown
 # Coleta de Lixo e Reciclagem na Praça
 
 Este projeto consiste em uma experiência interativa em realidade virtual em uma pequena praça com diversos lixos espalhados por toda a sua extensão.
@@ -7,7 +6,7 @@ O jogador deve coletar todos os 25 lixos espalhados pela praça e colocá-los na
 
 ---
 
-# Interações
+## Interações
 
 Ao iniciar o jogo, um robô aparece orientando o jogador a limpar a praça.
 
@@ -21,7 +20,7 @@ Existem 5 tipos de lixo que devem ser coletados e colocados nas lixeiras corresp
 
 ---
 
-# Lixeira Errada
+## Lixeira Errada
 
 Se o jogador aproximar ou soltar o lixo na lixeira errada, o lixo não será coletado e o robô exibirá a seguinte mensagem:
 
@@ -29,7 +28,7 @@ Ops! Essa não é a lixeira correta!
 
 ---
 
-# Lixeira Correta
+## Lixeira Correta
 
 Ao aproximar o lixo da lixeira correta nenhuma informação será exibida.
 
@@ -61,7 +60,7 @@ Lixo orgânico pode virar adubo!
 
 ---
 
-# Objetivo Final
+## Objetivo Final
 
 Ao reciclar corretamente todos os 25 lixos espalhados pela praça, o robô exibirá a seguinte mensagem:
 
@@ -69,22 +68,22 @@ Parabéns! Você limpou toda a praça!
 
 ---
 
-# Imagens do Projeto
+## Imagens do Projeto
 
-<table>
-  <tr>
-    <td><img src="imagens/VR2 - 1.png" width="100%"></td>
-    <td><img src="imagens/VR2 - 2.png" width="100%"></td>
-    <td><img src="imagens/VR2 - 3.png" width="100%"></td>
-  </tr>
+<div align="center">
 
-  <tr>
-    <td><img src="imagens/VR2 - 4.png" width="100%"></td>
-    <td><img src="imagens/VR2 - 5.png" width="100%"></td>
-    <td><img src="imagens/VR2 - 6.png" width="100%"></td>
-  </tr>
-</table>
-```
+<p align="center">
+  <img src="Imagens/VR2%20-%201.png" width="30%">
+  <img src="Imagens/VR2%20-%202.png" width="30%">
+  <img src="Imagens/VR2%20-%203.png" width="30%">
+</p>
+
+<p align="center">
+  <img src="Imagens/VR2%20-%204.png" width="30%">
+  <img src="Imagens/VR2%20-%205.png" width="30%">
+  <img src="Imagens/VR2%20-%206.png" width="30%">
+</p>
+</div>
 
 ## Link com o video apresentação
 https://drive.google.com/file/d/1go9MD5JNFhZ8HbxR_LhzoBeT1oj5Rh3k/view?usp=sharing
